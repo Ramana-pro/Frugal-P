@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Intelligent Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form id="registrationForm">
+
+    <label>First Name*</label>
+    <input type="text" id="firstName">
+    <span class="error" id="firstNameError"></span>
+
+    <label>Last Name*</label>
+    <input type="text" id="lastName">
+    <span class="error" id="lastNameError"></span>
+
+    <label>Email*</label>
+    <input type="email" id="email">
+    <span class="error" id="emailError"></span>
+
+    <label>Phone Number*</label>
+    <input type="text" id="phone">
+    <span class="error" id="phoneError"></span>
+
+    <label>Gender*</label>
+    <input type="checkbox" name="gender" value="Male"> Male
+    <input type="checkbox" name="gender" value="Female"> Female
+    <input type="checkbox" name="gender" value="Other"> Other
+    <span class="error" id="genderError"></span>
+
+    <label>Country</label>
+    <select id="country">
+        <option value="">Select</option>
+        <option value="India">India</option>
+        <option value="USA">USA</option>
+    </select>
+
+    <label>State</label>
+    <select id="state"></select>
+
+    <label>City</label>
+    <select id="city"></select>
+
+    <label>Password*</label>
+    <input type="password" id="password">
+    <span class="error" id="passwordError"></span>
+
+    <label>Confirm Password*</label>
+    <input type="password" id="confirmPassword">
+    <span class="error" id="confirmPasswordError"></span>
+
+    <label>
+        <input type="checkbox" id="terms"> Accept Terms & Conditions*
+    </label>
+    <span class="error" id="termsError"></span>
+
+    <br><br>
+    <button type="submit" id="submitBtn" disabled>Register</button>
+
+</form>
+
+<p id="successMessage"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
